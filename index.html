@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#161b13" />
+    <meta name="description" content="Play SnakeMania 3D, a farm-themed snake game with three modes, three difficulty levels, and keyboard or touch controls." />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <title>SnakeMania 3D</title>
+    <style>
+      body { margin: 0; background: #161b13; }
+      .boot { min-height: 100vh; display: grid; place-content: center; justify-items: center; gap: 12px; color: #c2d494; font: 700 14px Consolas, monospace; letter-spacing: .12em; }
+      .boot img { width: 54px; height: 54px; }
+    </style>
+  </head>
+  <body>
+    <div id="root"><div class="boot" role="status"><img src="%BASE_URL%favicon.svg" alt="" />Loading SnakeMania 3D</div></div>
+    <noscript>Enable JavaScript to play SnakeMania 3D.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,29 @@
+@import './App.css';
+
+:root {
+  font-family: Inter, "Segoe UI", system-ui, sans-serif;
+  color: #eee9dc;
+  background: #161b13;
+  color-scheme: dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --bg: #161b13;
+  --ink: #eee9dc;
+  --green: #c2d494;
+  --mono: "IBM Plex Mono", Consolas, "Liberation Mono", monospace;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { min-width: 300px; margin: 0; }
+button, input, select { font: inherit; }
+button { cursor: pointer; color: inherit; }
+button, a, label, select, input { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--green); outline-offset: 4px; }
+button { background: none; border: 0; }
+button, label { touch-action: manipulation; }
+img, svg { display: block; }
+h1, h2, h3, p, dl, dd { margin: 0; }
+fieldset { margin: 0; min-inline-size: 0; padding: 0; border: 0; }
+legend { padding: 0; }
+::selection { background: var(--green); color: #102011; }
+[hidden] { display: none !important; }
